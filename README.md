@@ -2,26 +2,34 @@
 
 <h1 align="center"> Hello, I'm Ashraf Almayah! 👋</h1>
 
-<h2 align="center">Laravel & Vue Developer | Building Modern Web Experiences 🌐</h2>
+<h2 align="center">Backend Software Engineer (.NET 10 &amp; Laravel) 🌐</h2>
 
 <h3 align="center"> About Me 🚀 </h3>
-I'm a passionate software developer specializing in Laravel and Vue.js. My everyday work is focused on creating robust backends and compelling frontends for web applications—delivering clean, scalable solutions that make a real impact.
 
-Previously, I started my journey in game development, crafting immersive experiences with Unity. This background in games taught me creativity, problem-solving, and how to build engaging user experiences—skills I now channel into web development.
+I'm a **Backend Software Engineer (.NET 10 & Laravel)** currently working remotely as a **Backend Software Engineer (.NET)** at **Smart Mind** in Riyadh, Saudi Arabia (Feb 2026 – Present), building modular clinical platforms, hospital integrations, and real-time telehealth systems.
+
+Previously, I worked as a **Freelance Backend Software Engineer (.NET & Laravel)** (Apr 2022 – Jan 2026), shipping production e-commerce backends, GraphQL APIs, subscription and licensing services, and operational automation on MySQL, Redis, and PostgreSQL.
+
+**Languages:** Arabic (Native) · English (Professional Working Proficiency — C1 Overall, [EF SET Verified](https://cert.efset.org/PC8UmT))
 
 <h3 align="center"> What I Do 💻 </h3>
 
-I design and develop modern web applications using Laravel for powerful server-side logic and Vue.js for dynamic user interfaces. Whether it's building business tools, productivity apps, or interactive dashboards, I love bringing ideas to life on the web.
-
-I'm always exploring the latest in web technologies, and enjoy collaborating on projects that challenge me to learn and grow.
+- **Healthcare & Clinical Platforms (.NET 10):** Contributing on a three-engineer team to **Save Life Station** (ASP.NET Core 10, EF Core, PostgreSQL, SignalR, Hangfire), replacing cross-module data access with contracts and architecture tests, implementing NEWS2 vital-sign scoring, and owning the **Wasfaty** e-prescription integration (submit, edit, cancel, drug catalog sync, ICD-10; final UAT passed / pre-production).
+- **Hospital Integrations & Real-Time Telehealth:** Delivered **Hospital Mirror** (in-hospital patient device connected to the hospital HIS with audit logging, patient search, and duplicate-patient rejection), built a stateful **HL7 over MLLP** TCP socket listener on a real hospital HIS (testing / pre-launch), and built a self-hosted speech-to-speech translation agent using **Python, LiveKit Agents, and Azure Speech**.
+- **Production SaaS & E-Commerce (Laravel):** Shipped [**Varshop**](https://var-shop.com) as sole engineer — a Bagisto shop in 1+ year of production (Laravel, PHP, Laravel Octane, MySQL, Redis, GraphQL, GitHub Actions) with one-step guest checkout, governorate shipping/payment, COD, server-side **Meta Conversions API** tracking with Click-to-WhatsApp attribution, and a companion Flutter app (1,000+ downloads). Co-engineered **License Manager** (1 of 2 engineers; Laravel, Filament, Redis, MySQL) for Matbou3 with Ed25519 offline license leases, device seats, and a subscription API.
+- **Core Stack:** `.NET 10` · `C#` · `ASP.NET Core 10` · `EF Core` · `Laravel` · `PHP` · `Laravel Octane` · `Hangfire` · `PostgreSQL` · `MySQL` · `SQL Server` · `Redis` · `HL7` · `MLLP` · `TCP sockets` · `SignalR` · `GraphQL` · `Meta Conversions API` · `Python` · `LiveKit` · `Azure Speech` · `GitHub Actions`
 
 <h3 align="center"> My Goals 🎯 </h3>
 
-My goal is to be a go-to developer for Laravel and Vue, recognized for delivering solutions that are not only functional but delightful to use. I aim to keep improving my craft, contribute to open source, and help others build great things with these technologies.
+I focus on building dependable, well-structured backend systems for HealthTech and SaaS products—with clear module boundaries, reliable integrations, and production discipline across .NET 10 and Laravel.
 
 <h3 align="center"> Let's Connect! 🤝 </h3>
 
-If you're passionate about Laravel, Vue, or web development in general, let's connect! Check out my projects, reach out for collaboration, or just say hi.
+Open to remote roles and relocation opportunities.
+
+- **Portfolio:** [byashraf.com](https://byashraf.com)
+- **LinkedIn:** [linkedin.com/in/ashraf-almayah](https://linkedin.com/in/ashraf-almayah)
+- **Email:** [ashrafalmayah00@gmail.com](mailto:ashrafalmayah00@gmail.com)
 
 <h3 align="center"> GitHub Stats 📊 </h3>
 
