@@ -39,10 +39,10 @@ Open to remote roles and relocation opportunities.
 
 </div>
 
-[![Ashraf's GitHub stats](https://github-readme-stats.vercel.app/api?username=ashrafalmayah&count_private=true&show_icons=true&theme=dark&bg_color=0C1117)](https://github.com/ashrafalmayah)
+[![Ashraf's GitHub stats](https://github-stats-extended.vercel.app/api?username=ashrafalmayah&count_private=true&show_icons=true&theme=dark&bg_color=0C1117)](https://github.com/ashrafalmayah)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=ashrafalmayah&theme=dark&border_radius=4&ring=1A1B49&background=0C1117)](https://git.io/streak-stats)
 
 <h3 align="center"> Top Languages 📝 </h3>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ashrafalmayah&layout=compact&theme=dark&bg_color=0C1117)](https://github.com/ashrafalmayah)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=ashrafalmayah&layout=compact&theme=dark&bg_color=0C1117)](https://github.com/ashrafalmayah)
